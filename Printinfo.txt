@@ -1,0 +1,17 @@
+Raspberry Pi Touch Display 2 (7 tommer) med Pi 4 B – V3
+
+Print ett eksemplar av hver STL separat. Bruk millimeter og 100 % skala.
+Behold alle klips, ventilasjonsåpninger og USB-C-sporet på siden.
+Toppåpningen er lukket med vilje.
+
+01-Stativ-V3.stl    208,3 × 120,2 × 110,1 mm i filens orientering
+02-Deksel-V3.stl    100 × 104 × 30,5 mm i filens orientering
+
+Legg dekselet med gitteret ned som i filen. Velg orientering for
+stativet i sliceren. Sjekk byggevolum, overheng, klips og behov for
+støtter i lagvisningen. Pass på at støttene kan fjernes.
+
+Forslag for FDM med 0,4 mm dyse
+PLA, 0,2 mm lag, 3 vegger, 15–20 % fyll. Avtal farge med bestiller.
+Delene er ikke fysisk prøveprintet. Gi beskjed før eventuell skalering
+eller oppdeling, siden delene skal passe til skjermen.
